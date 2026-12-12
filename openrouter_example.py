@@ -15,7 +15,7 @@ response = requests.post(
     "X-OpenRouter-Title": "<YOUR_SITE_NAME>",  # Optional. Site title for rankings on openrouter.ai.
   },
   json={
-    "model": "~openai/gpt-sol-latest",
+    "model": "openrouter/free",
     "input": "What is the meaning of life?"
   }
 )
